@@ -1,1 +1,1 @@
-# beginner-git-commands
+# “Helpful Learning Resources”
