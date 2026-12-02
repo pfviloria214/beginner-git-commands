@@ -1,3 +1,8 @@
+# “Helpful Learning Resources”
+
+1. GitHub Guides
+2. W3Schools
+3. Visual Studio Code Documentation
 # beginner-git-commands
 
 This project is just a simple guide for beginners who want to learn using Git.
